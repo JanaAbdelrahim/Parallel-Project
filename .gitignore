@@ -26,5 +26,9 @@ bin/
 ### VS Code ###
 .vscode/
 
+
 ### Mac OS ###
 .DS_Store
+
+# Ignore compiled Java files
+*.class
