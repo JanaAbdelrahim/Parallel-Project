@@ -2,7 +2,7 @@ package pathfinding;
 
 import java.util.List;
 
-public class sequential {
+public class Sequential {
 
     public static void main(String[] args) {
         boolean[][] map = {
