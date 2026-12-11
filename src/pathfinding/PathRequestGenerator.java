@@ -9,7 +9,9 @@ public class PathRequestGenerator {
     private PathRequestGenerator() { }
 
     public static List<PathRequest> generateRandomRequests(Grid grid, int count, long seed) {
-
+        if (count < 0) {
+            throw new IllegalArgumentException("count cannot be negative");
+        }
         List<Cell> walkable = new ArrayList<>() ;
         for (int r=0; r<grid.getRows(); r++) {
             for (int c=0; c<grid.getCols(); c++) {
@@ -18,6 +20,9 @@ public class PathRequestGenerator {
                     walkable.add(cell);
                 }
             }
+        }
+        if (walkable.size() < 2) {
+            throw new IllegalArgumentException("Grid needs at least 2 walkable cells");
         }
 
         Random random = new Random(seed);
