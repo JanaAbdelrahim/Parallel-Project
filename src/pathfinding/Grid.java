@@ -49,7 +49,7 @@ public class Grid {
     }
 
     public boolean isValid(Cell cell) {
-        return cell.getRow() >= 0 && cell.getRow() < rows &&  cell.getCol() >= 0 && cell.getCol() < cols;
+        return cell != null && cell.getRow() >= 0 && cell.getRow() < rows &&  cell.getCol() >= 0 && cell.getCol() < cols;
     }
 
     public boolean isWalkable(Cell cell) {
