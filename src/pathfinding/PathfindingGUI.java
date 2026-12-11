@@ -8,8 +8,8 @@ import java.util.concurrent.ExecutionException;
 
 public class PathfindingGUI {
 
-    private static final int GRID_ROWS = 15;
-    private static final int GRID_COLS = 15;
+    private static final int GRID_ROWS = 50;
+    private static final int GRID_COLS = 50;
     private static final long SEED = 42L;
 
     private static JFrame frame;
