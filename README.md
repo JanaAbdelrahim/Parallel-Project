@@ -15,7 +15,7 @@ A Java application that finds shortest paths on a 2D grid with obstacles (BFS fo
 | Tool | Version |
 |------|---------|
 | JDK | 11 or newer (developed with a recent JDK; no external libraries) |
-| Python 3 (optional, only to regenerate the plots) | pandas, seaborn, matplotlib, jupyter |
+
 
 No Maven/Gradle and no third-party Java libraries are needed.
 
