@@ -1,8 +1,8 @@
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("Hello, World!");
+import pathfinding.PathfindingGUI;
 
-        System.out.println("My first Java program");
-        System.out.println("Jana");
+public class Main {
+
+    public static void main(String[] args) {
+        PathfindingGUI.GUI();
     }
 }
